@@ -1,0 +1,7 @@
+cryptocmd==0.6.1
+geopy==2.2.0
+meteostat==1.6.1
+pandas==1.4.2
+plotly==5.8.0
+sage==0.0.0
+sagemath_standard==9.5
